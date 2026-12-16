@@ -1,0 +1,28 @@
+{
+  "schema": "msuanos-plus-v1",
+  "soft_key": "whiteip",
+  "name": "白名单IP",
+  "version": "1.0.0",
+  "target": "production",
+  "plus_type": "llm",
+  "sub_category": "",
+  "install_mode": "click",
+  "supported_editions": [
+    "enterprise",
+    "cluster"
+  ],
+  "install_location": "ent",
+  "built_in": true,
+  "zip_sha256": "6505bcd2ba024f7772d34ef6b52059f75f2786429a0a6cf4979a4320bbd129ea",
+  "zip_size": 1063,
+  "files": {
+    "dev.json": {
+      "sha256": "c00f5c5b58a1e42184826a54efb41338159c05815b272816ad675191c8dd46b3",
+      "size": 738
+    },
+    "plugin.json": {
+      "sha256": "2ebda089bfd4d79efc614336ae603824e52c985c64da8f0e1b49fa33abcb4f24",
+      "size": 516
+    }
+  }
+}

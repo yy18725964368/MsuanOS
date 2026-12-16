@@ -1,0 +1,29 @@
+{
+  "schema": "msuanos-plus-v1",
+  "soft_key": "pyrunner",
+  "name": "Python 运行器",
+  "version": "1.0.0",
+  "target": "production",
+  "plus_type": "wf",
+  "sub_category": "code",
+  "install_mode": "preset",
+  "supported_editions": [
+    "community",
+    "enterprise",
+    "cluster"
+  ],
+  "install_location": "std",
+  "built_in": true,
+  "zip_sha256": "f05a0211989efba389a6a7ece5d4ff07afa15dd42ac4617f9caec5ef5cfc8e42",
+  "zip_size": 1094,
+  "files": {
+    "dev.json": {
+      "sha256": "504062aa0131eb822b1db9352c1d2b884c35a28f9bf91830d9c7a536f512d9e6",
+      "size": 793
+    },
+    "plugin.json": {
+      "sha256": "d841e251bc8e9650c83c0b7e157b9c05f8865b60f12addaa5c50e800c9c59279",
+      "size": 490
+    }
+  }
+}

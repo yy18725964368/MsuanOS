@@ -1,0 +1,28 @@
+{
+  "schema": "msuanos-plus-v1",
+  "soft_key": "https",
+  "name": "HTTPS 加密访问",
+  "version": "1.0.0",
+  "target": "production",
+  "plus_type": "llm",
+  "sub_category": "",
+  "install_mode": "click",
+  "supported_editions": [
+    "enterprise",
+    "cluster"
+  ],
+  "install_location": "ent",
+  "built_in": true,
+  "zip_sha256": "c4bd5f24e3e14f6e5f6818f251e6c1f525b6c1316854377b38bf6cffe5b5d283",
+  "zip_size": 987,
+  "files": {
+    "dev.json": {
+      "sha256": "c73cf83fa24c2bbe840d39428ed9961e25e7e6f41fdd3e5a3293f45f8eda1ca6",
+      "size": 681
+    },
+    "plugin.json": {
+      "sha256": "e8465cb4530a62016f4b00371c3ee1313084189e0ca2c861c6d39393e9fb8002",
+      "size": 455
+    }
+  }
+}

@@ -1,0 +1,562 @@
+﻿========================================================================
+ MsuanOS 盟算大模型部署系统 · 最终用户许可协议（EULA）
+ MsuanOS (MengSuan Local Model Deployment System) · End User License Agreement
+ 版权（C）2022-2026 重庆企客巴巴信息科技有限公司（盟算）  保留全部权利
+ 协议版本：2026.11      生效方式：安装、复制或以任何方式使用本软件即视为接受
+========================================================================
+
+本软件由 重庆企客巴巴信息科技有限公司（以下简称「我们」）提供。
+本协议与下列平台文件共同构成您使用本软件的完整合同，冲突时以本软件的
+专有条款为准，法律强制性规定优先于全部约定：
+  · 盟算用户协议      https://www.msuan.com  「用户协议」
+  · 盟算隐私政策      https://www.msuan.com  「隐私政策」
+  · 盟算免责声明      https://www.msuan.com  「免责声明」
+阅读建议：第 3 条（授权范围）、第 7 条（数据处理）、第 11/12 条（担保与
+责任限制，含对您权利的实质性限制）为关键条款，请重点阅读。
+
+第一部分  中文条款
+
+1. 定义
+   1.1「本软件」指 MsuanOS 主控程序、算力端程序、更新器、随包文档与界面，
+      含其修改版、升级版本与组件（合称「软件」）。
+   1.2「授权文件」指我们签发的 licenseA/keyB 文件，其中载有版本、设备数量
+      上限、能力清单、到期时间与硬件摘要。
+   1.3「部署方」指安装、配置或运营本软件的组织或个人；「最终用户」指向
+      部署方取得服务的对象。
+   1.4「模型权重」指由第三方厂商发布、由部署方自行下载取得的大模型参数文件。
+
+2. 接受协议
+   安装、复制、加载或以任何方式使用本软件，即表示您已阅读并接受本协议。
+   如您代表某组织接受本协议，即表示您有约束该组织的权限。若您不同意，
+   请停止安装并使用删除程序。
+
+3. 许可授予与范围
+   3.1 我们授予您一项非独占、不可转让、未经许可不得再许可的本地使用许可，
+       在您合法控制的服务器或工作站上安装并运行本软件，用于为部署方自身
+       或其客户提供模型推理调度服务。
+   3.2 版本与设备上限（以授权文件签发值为准，超出即拒绝接入）：
+       · 社区版：免授权费，可接入算力设备 3 台；
+       · 企业版：可接入 8 台，另含市场免费取包能力；
+       · 集群版：可接入 16 台，另含插件定制能力；
+       · 需要超出上限的，由我们后台按每台另行计价并重新签发授权文件。
+   3.3 授权期限：本软件各版本（含社区版）均为永久授权，平台签发时到期时间
+       统一写至 2999-12-31，不再按年计时；程序内置的社区版预置授权以其自身
+       载明的到期时间为准，具体到期时间以授权文件载明的 expire_at 为准。
+       授权被平台撤销的，本许可终止。
+   3.4 授权与硬件绑定：授权文件内含本机硬件摘要，我们仅通过平台私钥重新
+       签发的方式变更绑定关系；重装或更换操作系统本身不影响授权。
+       硬件成分发生任何变动（含加装或更换硬盘）即视为设备身份改变，
+       原授权在新配置上失效，需按当前版本价目重新购买并重新提交申请。
+   3.5 本许可不包含将本软件作为独立商品对外销售、出租、托管转售或
+       嵌入他人产品进行再分发的权利；如需上述用途，请另行取得书面授权。
+
+4. 使用限制与禁止行为
+   4.1 不得删除、遮盖或修改本软件的版权声明、商标、许可与免责文本。
+   4.2 不得绕过、破坏或仿制授权校验、能力闸门、设备数量限制、水印标识等
+       技术措施；法律法规明确允许的安全性测试与互操作性逆向除外。
+   4.3 不得利用本软件从事违反使用地法律的活动，包括但不限于：危害国家安全、
+       侵害他人知识产权/名誉/隐私/个人信息权益、生成传播违法或有害内容、
+       实施欺诈、爬取或投毒训练数据、规避内容审核。
+   4.4 不得将本软件用于对生命、健康、金融授信、司法、就业、保险、住房等
+       具有重大影响的自动化决策场景而未经人工复核与相应行业合规评估。
+   4.5 不得用于开发、测试或使用被出口管制与制裁法律禁止的用途或对象（第 9 条）。
+
+5. 知识产权
+   5.1 本软件的全部著作权、专利、商标（含「盟算®」「MsuanOS」字样与标识）
+       及商业秘密归我们或相关权利人所有；本协议未明示授予的权利一律保留。
+   5.2 您通过本软件处理的自有数据、您上传的提示词，以及在本软件配合下由模型
+       生成的内容，其权利归属按您所采用的模型许可与适用法律确定；我们不因
+       提供调度软件而主张对上述内容的所有权。
+   5.3 第三方开源组件、模型权重的权利归其各自权利人，见第 6 条。
+
+6. 第三方组件、模型权重与开源许可
+   6.1 本软件随包或配合使用的第三方组件及其许可，完整列于同目录
+       《THIRD_PARTY_NOTICES.md》。各组件按其原始许可条款提供，我们不对
+       其作出任何额外或放宽的授权，也不限制您依该等许可本应享有的权利。
+   6.2 采用 MIT/BSD/Apache 等许可的组件，其版权与许可声明已按要求随包保留；
+       Electron 运行时所含 Chromium 及其他组件的许可全文见发行目录的
+       LICENSE.electron.txt 与 LICENSES.chromium.html。
+   6.3 本软件不内置、不复制、不再分发任何模型权重或推理内核二进制。
+       推理内核（llama.cpp / llama-server）与模型权重均由部署方从第三方官方
+       渠道自行取得，取得即视为您已阅读并接受该第三方许可（含开源模型许可、
+       社区许可、可接受使用政策与属地合规要求），其对用途、商用、再分发、
+       蒸馏与微调的限制由您自行判断并承担。
+   6.4 推理内核若采用 NVIDIA CUDA 等厂商构建版本，还需遵守该厂商的
+       最终用户许可协议（含对再分发与使用的限制）。
+
+7. 数据处理与隐私（本软件形态）
+   7.1 本地留存为主：模型权重、提示词与推理内容、审计日志、数据库
+       （data/app.db）、运行日志（logs/）全部保存在部署方控制的本机或内网
+       目录，不上传到我们或任何第三方服务器。
+   7.2 下列点位会发生网络通信，仅传输完成该功能所必需的最小字段：
+       · 云服务可达性探测：对平台域名的 HEAD 请求，间隔约 8 秒、超时 3 秒；
+       · 授权申请与校验上报：本地生成的公钥、盐规则版本、申请文件名、
+         校验结论与失败环节、软件版本、硬件摘要（hw_digest）与硬件
+         原始串（hw_material，即第 7.3 条字段按盐规则顺序拼装的原文，
+         平台据此反解设备信息用于人工核对与售后）、时间戳；同一结论
+         每 6 小时仅留一条存活证据；撤销状态每小时轮询一次；
+       · 设备信息推送：运行期周期性上报，字段范围见第 7.3 条；
+       · 更新检查与取包：软件版本号、渠道、包与清单哈希；更新包自平台域名下载；
+       · 市场取包与插件预置、字典同步：在界面主动操作时发生，登录态经平台
+         账号鉴权；字典不会自动同步，仅在点击「同步字典」时访问平台接口；
+       · 模型权重下载：默认经由第三方镜像域名 https://hf-mirror.com 取得
+         官方仓库内容，可通过环境变量 MSUANOS_HF_ENDPOINT 改为直连
+         huggingface.co 或使用其他源；镜像站点不由我们运营，其日志与传输
+         政策以该站点为准；
+       · 登录态穿透（SSO）：一次性短时票据与平台 Cookie，用于在桌面壳内
+         完成盟算账号登录。
+   7.3 硬件信息的范围与用途：本机向平台推送主机名、操作系统与架构、
+       局域网 IP、网卡 MAC 地址、主板序列号、磁盘序列号、CPU/内存/显卡
+       规格、程序与权重目录路径、软件版本与授权状态；上述字段同时按
+       盐规则顺序拼装为硬件原始串（hw_material）并派生 SHA256 硬件摘要
+       （hw_digest），摘要写入授权件用于绑定本机、防拷贝与撤销核对。
+       传输经 TLS 并由本机 Ed25519 私钥签名自证；平台仅将这些字段用于
+       授权管理、版本匹配与远程体检，不用于用户画像、广告或模型训练，
+       也不与对话内容关联。上述字段在 GDPR 与《个人信息保护法》下
+       属于可识别到设备的标识类个人信息，法律依据为履行本许可合同
+       所必需（GDPR 第 6(1)(b) 条）：若您需要最小化，可在网络层限制本
+       程序访问平台域名或关闭顶栏「云服务」（代价是失去在线授权、
+       自动更新与远程体检），也可通过第 17 条联系方式行使查阅、
+       更正、删除等权利。
+   7.4 用户控制：顶栏「云服务」开关置为关闭后，本机不再发起任何对外上报
+       与取包（进入完全离网运行，软件仍可正常调度已下载模型）；
+       删除 data/ 即清除本地业务数据，删除 runtime/license/ 即清除本机
+       授权件（删除后将降级为社区版能力，请先确认不影响业务）。
+   7.5 保留期限：平台侧仅保留与授权、订单、维权与法定义务相关的必要记录；
+       运行期上报按第 7.2 条的频率收敛留痕，撤销与账单记录按属地法律要求的
+       最短必要期限保存。
+   7.6 跨境与境外用户：我们的服务器位于中华人民共和国境内。若您位于欧洲
+       经济区、英国或其他对数据跨境有特别要求的地区，本条即为我们对该等
+       传输的告知；我们可按您要求签署数据处理协议（DPA）并提供标准合同
+       条款等保障措施。您作为部署方向您的最终用户处理个人信息时，您是
+       个人信息处理者/控制者，应自行履行告知同意、法律基础与本地化义务。
+   7.7 本软件不面向儿童提供，不以儿童为对象收集数据，不含广告与画像追踪。
+
+8. 人工智能生成内容的标识与合规义务
+   8.1 本软件为本地部署的推理调度工具。若部署方利用本软件向中华人民共和国
+       境内公众提供生成或合成服务，部署方即为相应服务的提供者，应自行履行
+       《生成式人工智能服务管理暂行办法》《互联网信息服务深度合成管理规定》
+       《人工智能生成合成内容标识办法》（2025 年 9 月 1 日施行）项下的义务，
+       包括：显著式标识、元数据/隐式标识、日志留存、投诉处理、训练数据合法
+       来源、评估与备案（依属地要求）。
+   8.2 本软件提供水印与标识相关能力，用于协助部署方满足隐式标识要求；
+       您不得移除、伪造或协助他人移除、伪造合法要求添加的内容标识。
+   8.3 若服务面向欧盟用户，还需注意欧盟《人工智能法》关于通用人工智能模型
+       与 AI 生成内容机器可读标识、深度伪造披露等透明度义务；本文不构成
+       法律意见，请结合您的业务范围取得属地专业意见。
+
+9. 出口管制与制裁
+   本软件及其技术数据可能受中华人民共和国、美国以及其他法域的出口管制与
+   制裁法律约束。您承诺并保证：不向受制裁国家或地区、被列名实体或个人，
+   或任何被禁止的最终用途（包括大规模杀伤性武器、军事最终用途等）出口、
+   再出口、转让或提供本软件、模型权重、算力服务或相关技术数据。模型权重
+   另受其厂商许可中的使用地与用途限制约束，须由部署方自行判定。
+
+10. 更新、支持与生命周期
+   10.1 更新为可选功能：发现新版本后由您决定是否立即更新或先下载验证，
+        您可以长期停留在当前版本。更新包经平台签名校验，校验不通过即拒绝安装。
+   10.2 更新以原子替换方式写入程序文件，不覆盖 data/、worker/ 下的权重
+        与用户数据；失败自动回滚到更新前版本。建议更新前备份 data/ 目录。
+   10.3 我们按版本发布节奏提供缺陷修复与安全更新；某一版本停止支持的
+        时间与方式以平台公告或书面通知为准。停止支持后本软件仍可继续使用
+        已获授权的现有功能，但不再获得修复与安全保障。
+   10.4 发现安全漏洞或需要行使数据相关权利，请通过第 17 条联系方式告知。
+
+11. 担保否认（重要，请重点阅读）
+   在适用法律允许的最大范围内，本软件及相关文档按「现状」「现有」基础提供，
+   我们不作出任何明示或默示的担保，包括但不限于对适销性、特定用途适用性、
+   不侵权、准确性、持续可用、无中断、无错误、无恶意代码的担保。
+   本软件不保证：模型输出的真实性、准确性、完整性、无害性或可用性；
+   特定硬件组合下的性能、稳定性与硬件寿命；第三方镜像、仓库或模型文件的
+   可用性、安全性与许可合规性；网络、电源或不可抗力情形下的连续服务。
+   您需要自行验证输出、自行评估硬件与负载风险、自行备份数据。
+   部分地区法律不允许排除特定担保（例如消费者合同的法定权利、默示适销性
+   担保），在此类地区，上述排除仅在法律允许的范围内对您适用，您依法享有的
+   不可排除权利不受本协议影响。
+
+12. 责任限制（重要，请重点阅读）
+   12.1 在适用法律允许的最大范围内，我们对因使用或无法使用本软件而产生的
+        任何间接、附带、特殊、惩戒性或后果性损失不承担责任，包括利润损失、
+        商誉损失、数据丢失或损坏、业务中断、替代方案费用、显存/硬件损耗、
+        模型输出错误导致的下游决策损失，即使我们已被告知该等损失可能发生。
+   12.2 在适用法律允许的最大范围内，我们就本协议项下全部索赔累计承担的
+        赔偿责任总额，不超过您在索赔发生前十二个月内就本软件实际支付的费用
+        总额；社区版（未支付费用）用户的赔偿上限为人民币 1000 元。
+   12.3 下列责任不受本条限制或排除：因我们故意或重大过失造成的损失；
+        造成人身伤亡的责任；法律明文规定不得免除或限制的其他责任。
+   12.4 消费者/终端用户所在法域的强制性保护（例如欧盟、英国、澳大利亚、
+        土耳其等地消费者法下的法定权利）不受本协议影响。
+
+13. 用户赔偿与不侵权承诺
+   您承诺合法使用本软件及您接入的模型。因您使用本软件、您配置的服务、
+   您接入的模型或您生成/传播的内容而引发的第三方索赔、行政调查或诉讼，
+   由您自行应对并承担责任；给我们造成损失的，您应依法赔偿，包括合理的
+   律师费与公证费。
+
+14. 期限与终止
+   14.1 本协议自您接受时起生效，持续至按本条终止。
+   14.2 您可随时停止使用并删除本软件与全部副本以终止本协议。
+   14.3 您实质违反本协议、授权文件被平台撤销、许可期限届满或未支付
+        相应费用的，我们的许可终止；我们终止前会通过授权校验状态或书面
+        通知的方式使您知悉，法律另有规定的除外。
+   14.4 终止后，您应立即停止使用并删除全部副本，同时删除或销毁本机
+        授权文件；本软件在授权被撤销时会自动降级为社区版能力，不删除
+        您的业务数据，数据删除由您自行操作。第 5、6、11—13、16、17 条
+        在终止后继续有效。
+
+15. 转让、分包与分发
+   未经我们事先书面同意，您不得转让、出借、质押、出租、再许可或以任何
+   方式将本软件的权利义务转移给第三方。您可在同一主体内部为业务连续性
+   迁移至新设备，但须同步删除原设备上的部署；处置（含出售、报废）承载
+   本软件的设备前，须删除本软件、授权文件与全部业务数据。
+
+16. 适用法律与争议解决
+   16.1 本协议的订立、效力、解释、履行及争议解决，适用中华人民共和国
+        法律（不含其冲突法规则）。
+   16.2 因本协议引起的争议，双方应首先友好协商；协商不成的：
+        · 部署方位于中华人民共和国境内的，提交我们所在地有管辖权的
+          人民法院诉讼解决；
+        · 部署方位于境外的，提交新加坡国际仲裁中心（SIAC）按其届时有效
+          的仲裁规则以英文在新加坡仲裁解决，仲裁裁决为终局并对双方有
+          约束力。
+   16.3 本条不影响您作为消费者在 habitual residence 所在法域享有的强制性
+        法律保护，包括由当地法院管辖的权利；如当地强制性规则与本条冲突，
+        以当地强制性规则为准。
+
+17. 通知、联系与投诉
+   · 软件许可、授权、发票与商务：fankui@msuan.com
+   · 隐私与数据主体请求（查阅、更正、删除、可携带、撤回同意）：
+     fankui@msuan.com（请注明「隐私请求」及部署标识，我们将在十五个工作日内
+     答复；涉及法定身份核验的除外）
+   · 侵权投诉与内容举报（含知识产权、人格权、违法内容）：
+     fankui@msuan.com（请提供权属或侵权初步证据、联系方式）
+   · 安全漏洞报告：fankui@msuan.com（请注明「安全」）
+   · 平台运营主体：重庆企客巴巴信息科技有限公司；网站备案：
+     渝ICP备19015531号-5；公安备案：渝公网安备50019002504169号；
+     算法备案：网信算备500112575473001250017 号
+   通知以邮件送达之日或平台内消息展示之日起生效。上述备案与登记信息
+   针对平台服务；部署方以自身名义对外提供生成式 AI 服务时所需的备案、
+   许可或评估，须由部署方自行办理（第 8 条）。
+
+18. 其他条款
+   18.1 可分割性：任一条款被认定无效或不可执行，不影响其余条款效力；
+        无效条款应在法律允许范围内以最接近原意的有效条款替代。
+   18.2 完整协议与语言：本协议与第 1 条所列平台文件构成完整约定，
+        取代此前口头或书面的表述。中文文本与英文文本具有同等效力；
+        两者不一致时，以中文文本为准，但强制性当地法律另有要求的除外。
+   18.3 条款变更：我们在新版本、补充协议或平台公告中更新本协议条款，
+        更新随版本发布即生效；您在生效后继续使用本软件视为接受变更，
+        不同请停止使用。已签订的书面个别协议优先于本条。
+   18.4 不弃权：我们未行使或迟延行使某项权利，不构成对该权利的放弃。
+   18.5 本文以中文/英文双语呈现，供您完整阅读；如需与您属地语言版本，
+        请通过第 17 条联系方式索取。
+
+========================================================================
+
+第二部分  END USER LICENSE AGREEMENT (English)
+
+MsuanOS Local Model Deployment System  (C) 2022-2026 Chongqing Qikebaba
+Information Technology Co., Ltd. (registered name:
+重庆企客巴巴信息科技有限公司; brand: MengSuan / 盟算). All rights reserved.
+This EULA, together with the MengSuan Terms of Use, Privacy Policy and
+Disclaimer published at https://www.msuan.com, forms the complete agreement
+between you and us. Statutory mandatory rules prevail over these terms.
+Read Sections 3 (grant), 7 (data), 11 and 12 (warranty and liability) closely —
+they materially limit your rights.
+
+1. Definitions
+   "Software" means the MsuanOS master program, worker program, updater,
+   bundled documentation and user interface, including updates and components.
+   "License Files" means the signed licenseA/keyB files stating edition,
+   device limit, capabilities, expiry and hardware digest.
+   "Deployer" means the party installing, configuring or operating the
+   Software; "End User" means the party served by the Deployer.
+   "Model Weights" means third-party model parameter files obtained by the
+   Deployer on its own initiative.
+
+2. Acceptance
+   Installing, copying, loading or otherwise using the Software constitutes
+   your acceptance of this EULA. If you act for an organisation, you represent
+   that you are authorised to bind it. If you do not agree, stop installing
+   and delete the Software.
+
+3. Licence grant and scope
+   3.1 We grant you a non-exclusive, non-transferable, sub-licensable only
+       with written consent licence to install and run the Software on
+       hardware you lawfully control, to serve model inference workloads for
+       yourself or your customers.
+   3.2 Edition limits (the signed License Files prevail; connections beyond
+       the limit are refused): Community 3 compute devices (no fee),
+       Enterprise 8 devices (plus free marketplace packages), Cluster 16
+       devices (plus custom plugins). Additional devices are priced per
+       device and require re-signing of the License Files.
+   3.3 Term: the Community edition is licensed free of charge and remains
+       valid until the expiry recorded in the License Files in force on the
+       machine (including the pre-provisioned community entitlement built into
+       the build); community licences issued by the platform are valid for ten
+       years from issuance. Paid editions are perpetual licences whose expiry
+       is as recorded in the License Files. On expiry or revocation the licence
+       terminates automatically.
+   3.4 Hardware binding: the License Files contain a hardware digest. Only we
+       may re-bind it, by re-issuing signed License Files; after a major
+       hardware change you must re-validate or request re-issuance.
+   3.5 No right is granted to resell, rent, host-for-hire or embed the
+       Software in another product for redistribution without written consent.
+
+4. Restrictions
+   4.1 Do not remove, obscure or alter copyright notices, trade marks, the
+       licence or disclaimers.
+   4.2 Do not circumvent, disable or replicate licence validation, capability
+       gates, device limits or content-labelling mechanisms, except where
+       applicable law expressly permits security testing or interoperability
+       reverse engineering.
+   4.3 Do not use the Software for unlawful purposes, including infringement
+       of third-party IP, personality or privacy rights, unlawful or harmful
+       content generation or dissemination, fraud, unlawful data scraping or
+       training-data poisoning, or moderation evasion.
+   4.4 Do not rely on the Software for consequential automated decisions
+       (life, health, credit, justice, employment, insurance, housing)
+       without human review and the sector-specific compliance assessment
+       required by applicable law.
+   4.5 Do not use the Software for any end-user, end-use or destination
+       prohibited by export-control or sanctions law (Section 9).
+
+5. Intellectual property
+   All copyrights, patents, trade marks (including "MsuanOS" and "MengSuan")
+   and trade secrets in the Software belong to us or our licensors; all rights
+   not expressly granted are reserved. Your data, your prompts and the content
+   produced with the Software belong to you or the relevant right-holder as
+   determined by the applicable model licence and law; we claim no ownership
+   of them by virtue of providing the scheduling software. Third-party
+   components and model weights remain governed by their own licences.
+
+6. Third-party components, model weights and open-source licences
+   6.1 The third-party components of the Software and their licences are
+       listed in THIRD_PARTY_NOTICES.md shipped in the same directory. Each
+       component is provided under its original licence; we neither broaden
+       nor restrict the rights that licence already gives you.
+   6.2 Copyright and licence notices of MIT/BSD/Apache-licensed dependencies
+       are retained with the distribution. The Electron runtime ships
+       LICENSE.electron.txt and LICENSES.chromium.html containing the Chromium
+       component licences.
+   6.3 The Software does not embed, copy or redistribute any model weights or
+       inference-kernel binaries. You download the inference kernel
+       (llama.cpp / llama-server) and model weights yourself from third-party
+       official channels; by doing so you accept those third-party licences,
+       including open-model community licences, acceptable-use policies and
+       their restrictions on commercial use, redistribution, distillation and
+       fine-tuning, and you are responsible for complying with them.
+   6.4 Kernel builds using NVIDIA CUDA or other vendor toolchains are further
+       subject to the respective vendor end-user licence agreements.
+
+7. Data processing and privacy (as shipped)
+   7.1 Local by default: model weights, prompts, inference outputs, audit
+       logs, the SQLite database (data/app.db) and run logs (logs/) stay on
+       hardware controlled by the Deployer and are not uploaded to us or any
+       third party.
+   7.2 The following network operations occur, each carrying only the minimum
+       fields required for that function:
+       · cloud reachability probe: a HEAD request to the platform domain,
+         roughly every 8 seconds with a 3-second timeout;
+       · licence application and validation report: locally generated public
+         key, salt-rule version, application file name, validation outcome and
+         failed step, software version, hardware digest (hw_digest) and the
+         hardware material string (hw_material: the Article 7.3 fields joined in
+         salt-rule order, which the platform decodes for manual verification and
+         after-sales checks), timestamp. Identical conclusions are recorded at
+         most once every 6 hours; revocation status is polled hourly;
+       · device reporting: periodic uploads while the software runs, with the
+         field scope described in Article 7.3;
+       · update check and download: version, channel, package and manifest
+         hashes; packages are downloaded from the platform domain;
+       · marketplace, plugin preset and dictionary operations happen only when
+         you trigger them in the interface and are authenticated with your
+         platform account; the model dictionary is never synced automatically;
+       · model-weight download: by default fetched through the third-party
+         mirror https://hf-mirror.com; set MSUANOS_HF_ENDPOINT to use
+         huggingface.co directly or another source. That mirror is not
+         operated by us and its logging and transfer practices are its own;
+       · single sign-on: a short-lived one-time ticket and platform cookies,
+         used only to complete MengSuan account login inside the desktop shell.
+   7.3 Scope and use of hardware information: the machine sends the platform its
+       host name, operating system and architecture, LAN IP address,
+       network-interface MAC address, board serial, disk serial, CPU/memory/GPU
+       specifications, program and model-weight directory paths, software version
+       and licence status. The same fields are joined in salt-rule order into a
+       hardware material string (hw_material) and hashed with SHA256 into the
+       hardware digest (hw_digest), which is written into the License Files to
+       bind them to this machine, prevent copying and support revocation checks.
+       Transfers run over TLS and are self-attested by an Ed25519 signature from
+       a locally generated private key. The platform uses these fields only for
+       licence administration, version matching and remote health checks — never
+       for profiling, advertising or model training, and never linked to your
+       prompts or inference content. These fields are device-identifier personal
+       data under the GDPR and applicable personal information protection laws;
+       the lawful basis is necessity for the performance of this licence
+       contract (Article 6(1)(b) GDPR). To minimise them, block this program from
+       reaching the platform domains at the network layer or turn the
+       "Cloud service" switch off, accepting that online licensing, automatic
+       updates and remote health checks stop working; you may also exercise
+       access, rectification and erasure rights through the contacts in
+       Article 17.
+   7.4 Your controls: turning the "Cloud service" switch in the top bar off
+       stops all outbound reporting and downloads (fully offline operation,
+       already-downloaded models keep running). Deleting data/ removes your
+       local business data; deleting runtime/license/ removes the local
+       License Files (the machine then falls back to Community capabilities,
+       so check the business impact first).
+   7.5 Retention: we keep only records necessary for licensing, billing,
+       enforcement and legal obligations; runtime reports are deduplicated as
+       described above, and revocation/billing records are kept for the
+       minimum period required by applicable law.
+   7.6 Cross-border: our servers are located in mainland China. If you are in
+       the EEA, the United Kingdom or another jurisdiction with specific
+       transfer requirements, this section is our notice; on request we will
+       conclude a Data Processing Agreement and provide appropriate safeguards
+       such as standard contractual clauses. As a Deployer processing your own
+       end users' personal data you act as the controller/processor and must
+       discharge notice, consent, lawful-basis and localisation duties.
+   7.7 The Software is not directed at children, does not knowingly collect
+       children's data, and contains no advertising or behavioural tracking.
+
+8. AI-generated content labelling and compliance duties
+   8.1 The Software is a locally deployed inference-scheduling tool. If you
+       use it to provide generative or synthetic services to the public in a
+       regulated territory, you are the service provider and must discharge the
+       obligations there, including, for mainland China, those under the
+       Interim Measures for Generative AI Services, the Provisions on Deep
+       Synthesis Management and the Measures for Labelling AI-Generated and
+       Synthesised Content (effective 1 September 2025): prominent labels,
+       metadata/implicit labels, log retention, complaint handling, lawful
+       training data, and the required assessments or filings.
+   8.2 The Software provides watermarking capabilities to help implement
+       implicit labelling. You must not remove, alter, forge or facilitate
+       circumvention of content labels required by law.
+   8.3 For services offered to persons in the EU, note the transparency
+       obligations of the EU AI Act (machine-readable marking of AI-generated
+       content, deepfake disclosure, general-purpose AI duties). This EULA is
+       not legal advice; obtain local counsel for your scope of use.
+
+9. Export control and sanctions
+   The Software and its technical data may be subject to export-control and
+   sanctions laws of the PRC, the United States and other jurisdictions. You
+   represent that you will not export, re-export, transfer or supply the
+   Software, model weights, compute services or related technical data to any
+   sanctioned country, region, listed entity or person, or for any prohibited
+   end-use. Model weights are additionally restricted by their own licences
+   and by applicable local law, which you must assess yourself.
+
+10. Updates, support and lifecycle
+   10.1 Updating is optional: you decide whether to install immediately or to
+        download and test first, and you may stay on the current version.
+        Packages are signature-verified; verification failure aborts the update.
+   10.2 Updates replace program files atomically and never overwrite data/ or
+        the weights under worker/. A failed update rolls back automatically.
+        Back up data/ before updating as a precaution.
+   10.3 We provide defect and security fixes on our release cadence; the
+        end-of-support date for a version is announced by us in advance. After
+        end-of-support the Software keeps working with its already-licensed
+        features but receives no further fixes or security assurance.
+   10.4 Report vulnerabilities or exercise data rights via Section 17.
+
+11. DISCLAIMER OF WARRANTIES — READ CAREFULLY
+   TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE AND THE
+   DOCUMENTATION ARE PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF
+   ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, CONTINUOUS
+   AVAILABILITY, ERROR-FREE OPERATION, FREEDOM FROM MALICIOUS CODE AND
+   NON-INFRINGEMENT. WE DO NOT WARRANT THE TRUTHFULNESS, ACCURACY, SAFETY OR
+   FITNESS OF MODEL OUTPUTS; PERFORMANCE, STABILITY OR HARDWARE LIFESPAN ON A
+   GIVEN CONFIGURATION; OR THE AVAILABILITY, SAFETY AND LICENCE COMPLIANCE OF
+   THIRD-PARTY MIRRORS, REPOSITORIES, KERNELS OR MODEL WEIGHTS. YOU MUST VERIFY
+   OUTPUTS, ASSESS HARDWARE AND LOAD RISKS AND MAINTAIN YOUR OWN BACKUPS.
+   WHERE LOCAL LAW DOES NOT ALLOW SUCH EXCLUSIONS (FOR EXAMPLE MANDATORY
+   CONSUMER OR IMPLIED-WARRANTY RULES), THE ABOVE APPLIES ONLY TO THE EXTENT
+   PERMITTED, AND YOUR NON-WAIVABLE STATUTORY RIGHTS ARE UNAFFECTED.
+
+12. LIMITATION OF LIABILITY — READ CAREFULLY
+   12.1 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, WE ARE NOT LIABLE
+        FOR ANY INDIRECT, INCIDENTAL, SPECIAL, PUNITIVE OR CONSEQUENTIAL LOSS,
+        INCLUDING LOST PROFITS OR REVENUE, LOSS OF GOODWILL, LOSS OR CORRUPTION
+        OF DATA, BUSINESS INTERRUPTION, COST OF SUBSTITUTES, HARDWARE OR GPU
+        WEAR, AND LOSSES ARISING FROM DECISIONS BASED ON MODEL OUTPUTS, EVEN IF
+        WE WERE ADVISED OF THE POSSIBILITY OF SUCH LOSS.
+   12.2 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, OUR AGGREGATE
+        LIABILITY UNDER THIS EULA WILL NOT EXCEED THE FEES YOU ACTUALLY PAID US
+        FOR THE SOFTWARE IN THE TWELVE MONTHS PRECEDING THE FIRST CLAIM; FOR
+        COMMUNITY-EDITION USERS WHO PAID NO FEES, THE CAP IS CNY 1,000.
+   12.3 Nothing in this Section limits liability for our wilful misconduct or
+        gross negligence, for death or personal injury, or any liability that
+        applicable law provides may not be excluded or limited.
+   12.4 Mandatory consumer protection in your jurisdiction (for example in the
+        EU, the United Kingdom, Australia or Turkiye) is not affected.
+
+13. Indemnity and non-infringement of your use
+   You warrant lawful use of the Software and of the models you connect. You
+   shall handle and bear the consequences of, and indemnify us against,
+   third-party claims, regulatory investigations or proceedings arising from
+   your use of the Software, the services you configure, the models you attach
+   or the content you generate or disseminate, including reasonable legal fees.
+
+14. Term and termination
+   14.1 This EULA takes effect upon acceptance and continues until terminated.
+   14.2 You may terminate at any time by ceasing use and deleting the Software
+        and all copies.
+   14.3 On your material breach, on revocation of the License Files, on expiry
+        of the licence term or on non-payment of applicable fees, the licence
+        terminates; we make you aware through the validation status shown by the
+        Software or by written notice, unless the law provides otherwise.
+   14.4 After termination you must stop using and delete all copies and destroy
+        the local License Files. The Software then falls back to Community
+        capabilities; your business data is not deleted by us and removal
+        remains your action. Sections 5, 6, 11-13, 16 and 17 survive.
+
+15. Assignment and distribution
+   You may not assign, pledge, lend, rent, sub-licence or otherwise transfer
+   the rights in the Software without our prior written consent. Migration to
+   new hardware within the same entity is permitted provided the previous
+   deployment is deleted. Before disposing of equipment, delete the Software,
+   the License Files and all business data.
+
+16. Governing law and dispute resolution
+   16.1 This EULA is governed by the laws of the People's Republic of China,
+        excluding its conflict-of-laws rules.
+   16.2 The parties will first attempt good-faith negotiation. Failing that:
+        · for Deployers located in mainland China, disputes go to the
+          competent people's court where we are domiciled;
+        · for Deployers located elsewhere, disputes are finally settled by
+          arbitration in English in Singapore under the SIAC Rules then in
+          force, and the award is final and binding.
+   16.3 Nothing in this Section deprives a consumer of the protection of the
+        mandatory provisions of the law of his or her habitual residence,
+        including the right to bring proceedings in the courts of that country.
+
+17. Notices and contacts
+   · Licensing, orders and invoicing: fankui@msuan.com
+   · Privacy and data-subject requests (access, rectification, erasure,
+     portability, withdrawal of consent): fankui@msuan.com (mark "privacy")
+   · Infringement complaints and content reports (IP, personality rights,
+     unlawful content): fankui@msuan.com (attach prima facie evidence)
+   · Security vulnerability disclosure: fankui@msuan.com (mark "security")
+   · Operator: Chongqing Qikebaba Information Technology Co., Ltd.
+     (registered name: 重庆企客巴巴信息科技有限公司;
+     渝ICP备19015531号-5; 渝公网安备50019002504169号;
+     algorithm filing 网信算备500112575473001250017号)
+   Filings listed above relate to our platform services. Any filing, licence
+   or assessment you need in order to offer a generative-AI service in your own
+   name remains your responsibility (Section 8).
+
+18. Miscellaneous
+   18.1 Severability: invalid provisions do not affect the remainder; they are
+        replaced by the closest valid provision permitted by law.
+   18.2 Entire agreement and language: this EULA together with the platform
+        documents listed in the preamble is the entire agreement. The Chinese
+        and English texts are equally authoritative; in case of divergence the
+        Chinese text prevails, except where mandatory local law provides
+        otherwise.
+   18.3 Changes: we may amend these terms through a new version, a supplemental
+        agreement or a platform notice, effective on release; continued use
+        constitutes acceptance, otherwise stop using the Software. Individually
+        negotiated written agreements prevail over this Section.
+   18.4 No waiver by inaction.
+========================================================================

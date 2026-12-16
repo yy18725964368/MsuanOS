@@ -1,0 +1,29 @@
+{
+  "schema": "msuanos-plus-v1",
+  "soft_key": "dbquery",
+  "name": "数据库调用",
+  "version": "1.0.0",
+  "target": "production",
+  "plus_type": "wf",
+  "sub_category": "code",
+  "install_mode": "preset",
+  "supported_editions": [
+    "community",
+    "enterprise",
+    "cluster"
+  ],
+  "install_location": "std",
+  "built_in": true,
+  "zip_sha256": "4819a75a3cccd33c47731505a849194184eae91bbe772852e3daebfd7e188436",
+  "zip_size": 1084,
+  "files": {
+    "dev.json": {
+      "sha256": "754ab790492c15690873ac9052445e90200bb902eed4e627a5fac5d70d5fb8ea",
+      "size": 761
+    },
+    "plugin.json": {
+      "sha256": "036ad000601e051cbac4ebdcdc452c7f256d1ed827cafc9301b5a072166a535f",
+      "size": 473
+    }
+  }
+}
