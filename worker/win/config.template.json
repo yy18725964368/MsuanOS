@@ -1,0 +1,23 @@
+{
+  "master_addr": "192.168.1.100",
+  "master_port": 10666,
+  "ca_cert": "-----BEGIN CERTIFICATE-----\n在此粘贴 master 设备页提供的 CA 证书 PEM\n-----END CERTIFICATE-----\n",
+  "token": "sk-join-在此填入 master 设备页的入网令牌（不是 API Key）",
+  "label": "worker-01",
+  "heartbeat_sec": 5,
+  "models_dir": "",
+  "kernel_bin": "",
+  "media": {
+    "image_model": "",
+    "video_model": "",
+    "device": "auto",
+    "vram_limit_mb": 0,
+    "ip_adapter": ""
+  },
+  "inference": {
+    "mode": "ar",
+    "run_mode": "auto",
+    "ops": "",
+    "model": ""
+  }
+}
