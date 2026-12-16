@@ -1,0 +1,59 @@
+{
+  "schema": "msuanos-svc-node-v1",
+  "modality": "video",
+  "name": "文生视频业务流水线节点工具包",
+  "version": "1.0.0",
+  "engine": {
+    "bin_dir": "bin/video",
+    "kernels": ["comfyui", "comfy", "video-forge"],
+    "protocol": "http",
+    "invoke": {
+      "t2v": "POST {base}/prompt (ComfyUI 视频工作流：Wan / HunyuanVideo / LTX)",
+      "i2v": "POST {base}/prompt with first-frame image input"
+    }
+  },
+  "nodes": [
+    {
+      "key": "vd_prompt",
+      "title": "视频提示词优化节点",
+      "type": "llm",
+      "io": { "in": "text", "out": "text" },
+      "desc": "把剧情/画面描述改写为镜头语言提示词，约束时长、运镜与风格一致性"
+    },
+    {
+      "key": "vd_storyboard",
+      "title": "分镜脚本节点",
+      "type": "llm",
+      "io": { "in": "text", "out": "json" },
+      "desc": "长文本拆分为分镜序列（每镜含提示词/时长/转场），供逐镜生成后拼接"
+    },
+    {
+      "key": "vd_params",
+      "title": "参数校验节点",
+      "type": "tool",
+      "io": { "in": "json", "out": "json" },
+      "desc": "校验分辨率/帧率/时长/帧数上限，按显存与模型能力裁剪到可跑参数"
+    },
+    {
+      "key": "vd_t2v",
+      "title": "文生视频推理节点",
+      "type": "kernel",
+      "io": { "in": "text", "out": "video" },
+      "desc": "调用 bin/video 模态内核执行视频采样，长任务按心跳回报进度"
+    },
+    {
+      "key": "vd_audit",
+      "title": "内容合规审查节点",
+      "type": "tool",
+      "io": { "in": "video", "out": "video" },
+      "desc": "抽帧送审 + AI 生成标识水印与元信息注入"
+    },
+    {
+      "key": "vd_output",
+      "title": "成片输出入库节点",
+      "type": "output",
+      "io": { "in": "video", "out": "asset" },
+      "desc": "多分镜拼接成片，落资产目录并回传 URL/摘要"
+    }
+  ]
+}

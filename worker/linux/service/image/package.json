@@ -1,0 +1,52 @@
+{
+  "schema": "msuanos-svc-node-v1",
+  "modality": "image",
+  "name": "文生图业务流水线节点工具包",
+  "version": "1.0.0",
+  "engine": {
+    "bin_dir": "bin/image",
+    "kernels": ["sdc", "sd", "stable-diffusion", "comfyui"],
+    "protocol": "http",
+    "invoke": {
+      "t2i": "POST {base}/sd-image  (stable-diffusion.cpp)  |  POST {base}/prompt (ComfyUI workflow)",
+      "i2i": "POST {base}/sd-image with init_image"
+    }
+  },
+  "nodes": [
+    {
+      "key": "img_prompt",
+      "title": "提示词优化节点",
+      "type": "llm",
+      "io": { "in": "text", "out": "text" },
+      "desc": "把用户口语描述扩写为生图模型友好的正向/负向提示词（复用 bin/text 的 llama-server 实例）"
+    },
+    {
+      "key": "img_params",
+      "title": "参数校验节点",
+      "type": "tool",
+      "io": { "in": "json", "out": "json" },
+      "desc": "校验并归一分辨率/步数/CFG/种子等参数，按显存预算给出可跑的最大分辨率"
+    },
+    {
+      "key": "img_t2i",
+      "title": "文生图推理节点",
+      "type": "kernel",
+      "io": { "in": "text", "out": "image" },
+      "desc": "调用 bin/image 模态内核执行采样出图，多图时按 batch 并发上限排队"
+    },
+    {
+      "key": "img_audit",
+      "title": "内容合规审查节点",
+      "type": "tool",
+      "io": { "in": "image", "out": "image" },
+      "desc": "对产出图片做违规过滤与 AI 标识水印注入，未过审图不落资产"
+    },
+    {
+      "key": "img_output",
+      "title": "成图输出入库节点",
+      "type": "output",
+      "io": { "in": "image", "out": "asset" },
+      "desc": "成图落资产目录并回传 URL/摘要，供工作流 End 节点与云端业务引用"
+    }
+  ]
+}
